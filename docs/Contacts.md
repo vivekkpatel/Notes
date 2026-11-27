@@ -42,6 +42,7 @@ title: Contacts
 ### Chair Repair
 | Name | PhoneNumber | Address |
 | --- | --- | --- |
+| Rajhans Furniture | 96012 91099 | [Map](https://maps.app.goo.gl/dpX7ABuMazdnvwLi6) |
 | Chamunda Chair Repairing (Ravi Vasfoda) | 95580 80390 | |
 | Chamunda Chair Repairing (Ramesh Vasfoda) | 97251 88622 | |
 | Sagar Chair Repairing | 9605152347 | |
