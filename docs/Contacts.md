@@ -50,7 +50,7 @@ title: Contacts
 ### Bike Repair
 | Name | PhoneNumber | Address |
 | --- | --- | --- |
-| Atul Bhai | 97245 96219, 7405047758 | |
+| Atul Bhai/Mahesh bhai | 79903 68033, 97245 96219, 7405047758 | |
 | Kakadia EV Hub | 95123 61880 | [Map](https://maps.app.goo.gl/VUTTsJsEJAbyTUHEA) |
 
 ### Bag Repair
