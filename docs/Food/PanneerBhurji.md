@@ -25,6 +25,7 @@
 - Optional add grated cheese
 - optional : add coriander leaves
 - Server Roti or Sandwich bread with Onion salad
+- Optional : Add some chat masala and black pepper on top
 
 ## Reference
 - [Your Food Lab](https://www.youtube.com/watch?v=KgW--wj5iBM)
